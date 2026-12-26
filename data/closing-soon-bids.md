@@ -13,8 +13,8 @@ Refreshed: 2026-12-26 (UTC) | Total contracts: 25
 | Dec 31, 2026 | 5d | `238220` | Total Small Business | CO | Interior, Department of The | [15260 Agfo - Vc Sprinkler / Water Upgrade](https://noticedeck.pages.dev/bid/a003d7b1706a436d99353a1ef0b04360) |
 | Jan 4, 2027 | 9d | `111940` | Total Small Business | DC | Interior, Department of The | [Whb Hay Ridgecrest V2 (140LL027Q0043)](https://noticedeck.pages.dev/bid/9d5825a27c4f4a80989e9ad15c581760) |
 | Jan 5, 2027 | 10d | `561621` | Service-Disabled Veteran-Owned... | DC | Interior, Department of The | [NM/OK/TX Base Personal Locator Device](https://noticedeck.pages.dev/bid/6826cb7f318a422f95331c077e804420) |
-| Jan 5, 2027 | 10d | `238120` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [Precast concrete box Culverts, Mooshorn NWR](https://noticedeck.pages.dev/bid/e87dcab740024bd6bcd8b080cf820595) |
-| Jan 6, 2027 | 11d | `562211` | Total Small Business | HI | Department of Veterans Affairs | [VAPIHCS Biohazard and Infectious Waste Disposal](https://noticedeck.pages.dev/bid/831a86f64d494b2196c6d574d546649f) |
+| Jan 5, 2027 | 10d | `238120` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [Precast concrete box Culverts, Mooshorn](https://noticedeck.pages.dev/bid/e87dcab740024bd6bcd8b080cf820595) |
+| Jan 6, 2027 | 11d | `562211` | Total Small Business | HI | Department of Veterans Affairs | [VAPIHCS Biohazard and Infectious Waste](https://noticedeck.pages.dev/bid/831a86f64d494b2196c6d574d546649f) |
 | Jan 6, 2027 | 11d | `561499` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [Notice Regarding Dept. of the Interior, IBC](https://noticedeck.pages.dev/bid/babeb69eb5744c14bb4d7c19f41c5bd7) |
 | Jan 8, 2027 | 13d | `238990` | Full & Open (No Set-Aside) | CO | Interior, Department of The | [Wy Replacement of Mills Parking Lot](https://noticedeck.pages.dev/bid/20142b715a844b9a94cc25d1393b555f) |
 | Jan 8, 2027 | 13d | `236220` | Full & Open (No Set-Aside) | MS | General Services Administration | [PreSolicitation Step 1 Court Security Project](https://noticedeck.pages.dev/bid/6d0bd80f516f495fa16fce351f5ae572) |
@@ -23,7 +23,7 @@ Refreshed: 2026-12-26 (UTC) | Total contracts: 25
 | Jan 12, 2027 | 17d | `334510` | Service-Disabled Veteran-Owned... | MD | Department of Veterans Affairs | [NX EQ Transesophageal Echocardiography (TEE)](https://noticedeck.pages.dev/bid/87faf39920754310bd503f7281557c0a) |
 | Jan 13, 2027 | 18d | `314910` | Total Small Business | MI | Department of Defense | [Solicitation: Repair Kit, Tentage](https://noticedeck.pages.dev/bid/3509e35c4f094a02b223381d99ca5029) |
 | Jan 13, 2027 | 18d | `314910` | Full & Open (No Set-Aside) | MI | Department of Defense | [Solicitation - Repair Kit, Tentage](https://noticedeck.pages.dev/bid/47ad59a41929439bb97badc3762e6715) |
-| Jan 13, 2027 | 18d | `541519` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [RFI for the Modernization and Replacement of](https://noticedeck.pages.dev/bid/721c029f91ac4cd69a119b2f613db536) |
+| Jan 13, 2027 | 18d | `541519` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [RFI for the Modernization and Replacement](https://noticedeck.pages.dev/bid/721c029f91ac4cd69a119b2f613db536) |
 | Jan 18, 2027 | 23d | `811111` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [U.S. Fish and Wildlife Service 10-Year Vehicle](https://noticedeck.pages.dev/bid/07622ff8e1824aa0b0875dc18200a95d) |
 | Jan 18, 2027 | 23d | `811310` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [The U.S. Fish and Wildlife Service, Region 2](https://noticedeck.pages.dev/bid/589e8b6deec645849873dff4e2d3f1c0) |
 | Jan 21, 2027 | 26d | `561730` | Total Small Business | CO | Interior, Department of The | [Cato Fy27 Hazard Trees (140PP027Q0105)](https://noticedeck.pages.dev/bid/4c1fafc553904554b86412db7d7a7646) |
