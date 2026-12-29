@@ -5,42 +5,6 @@
   "count": 25,
   "contracts": [
     {
-      "notice_id": "28993bcc77b646d3b9536273b9ed558d",
-      "title": "USCG Sector Key West Recurring Landscaping",
-      "agency": "Department of Homeland Security",
-      "naics_code": "561730",
-      "set_aside": "Total Small Business",
-      "state": "FL",
-      "response_deadline": "Dec 29, 2026",
-      "deadline_iso": "2026-12-29",
-      "days_remaining": 1,
-      "url": "https://noticedeck.pages.dev/bid/28993bcc77b646d3b9536273b9ed558d"
-    },
-    {
-      "notice_id": "d7e64ccffce3440782d5eed6adcd777b",
-      "title": "Overton Index Data Base (140GG027Q0072)",
-      "agency": "Interior, Department of The",
-      "naics_code": "541519",
-      "set_aside": "Total Small Business",
-      "state": "VA",
-      "response_deadline": "Dec 29, 2026",
-      "deadline_iso": "2026-12-29",
-      "days_remaining": 1,
-      "url": "https://noticedeck.pages.dev/bid/d7e64ccffce3440782d5eed6adcd777b"
-    },
-    {
-      "notice_id": "e76aeb4201904ab5960ba7c88f059552",
-      "title": "USCG Sector Key West Closed Loop Cooling",
-      "agency": "Department of Homeland Security",
-      "naics_code": "541512",
-      "set_aside": "Total Small Business",
-      "state": "FL",
-      "response_deadline": "Dec 29, 2026",
-      "deadline_iso": "2026-12-29",
-      "days_remaining": 1,
-      "url": "https://noticedeck.pages.dev/bid/e76aeb4201904ab5960ba7c88f059552"
-    },
-    {
       "notice_id": "b8453ece3ab64009ba61fc61c9d2f0a5",
       "title": "Meve Solid Waste Removal (140PP027Q0129)",
       "agency": "Interior, Department of The",
@@ -49,7 +13,7 @@
       "state": "CO",
       "response_deadline": "Dec 30, 2026",
       "deadline_iso": "2026-12-30",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "url": "https://noticedeck.pages.dev/bid/b8453ece3ab64009ba61fc61c9d2f0a5"
     },
     {
@@ -61,7 +25,7 @@
       "state": "VA",
       "response_deadline": "Dec 30, 2026",
       "deadline_iso": "2026-12-30",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "url": "https://noticedeck.pages.dev/bid/c16e45c9ffe84767b7e52b9a351cb16f"
     },
     {
@@ -73,7 +37,7 @@
       "state": "CA",
       "response_deadline": "Dec 31, 2026",
       "deadline_iso": "2026-12-31",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "url": "https://noticedeck.pages.dev/bid/957f44d9416e4eebaffd68fee7468988"
     },
     {
@@ -85,7 +49,7 @@
       "state": "CO",
       "response_deadline": "Dec 31, 2026",
       "deadline_iso": "2026-12-31",
-      "days_remaining": 3,
+      "days_remaining": 2,
       "url": "https://noticedeck.pages.dev/bid/a003d7b1706a436d99353a1ef0b04360"
     },
     {
@@ -97,7 +61,7 @@
       "state": "CA",
       "response_deadline": "Jan 1, 2027",
       "deadline_iso": "2027-01-01",
-      "days_remaining": 4,
+      "days_remaining": 3,
       "url": "https://noticedeck.pages.dev/bid/a50cbf0fdd99486d8af4d59cdac40b45"
     },
     {
@@ -109,7 +73,7 @@
       "state": "International",
       "response_deadline": "Jan 4, 2027",
       "deadline_iso": "2027-01-04",
-      "days_remaining": 7,
+      "days_remaining": 6,
       "url": "https://noticedeck.pages.dev/bid/3463ba7d6cbb4e558b3d273b74ddbe17"
     },
     {
@@ -121,8 +85,20 @@
       "state": "DC",
       "response_deadline": "Jan 5, 2027",
       "deadline_iso": "2027-01-05",
-      "days_remaining": 8,
+      "days_remaining": 7,
       "url": "https://noticedeck.pages.dev/bid/6826cb7f318a422f95331c077e804420"
+    },
+    {
+      "notice_id": "e87dcab740024bd6bcd8b080cf820595",
+      "title": "Precast concrete box Culverts, Mooshorn",
+      "agency": "Interior, Department of The",
+      "naics_code": "238120",
+      "set_aside": "Full & Open (No Set-Aside)",
+      "state": "VA",
+      "response_deadline": "Jan 5, 2027",
+      "deadline_iso": "2027-01-05",
+      "days_remaining": 7,
+      "url": "https://noticedeck.pages.dev/bid/e87dcab740024bd6bcd8b080cf820595"
     },
     {
       "notice_id": "831a86f64d494b2196c6d574d546649f",
@@ -133,7 +109,7 @@
       "state": "HI",
       "response_deadline": "Jan 6, 2027",
       "deadline_iso": "2027-01-06",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "url": "https://noticedeck.pages.dev/bid/831a86f64d494b2196c6d574d546649f"
     },
     {
@@ -145,7 +121,7 @@
       "state": "VA",
       "response_deadline": "Jan 6, 2027",
       "deadline_iso": "2027-01-06",
-      "days_remaining": 9,
+      "days_remaining": 8,
       "url": "https://noticedeck.pages.dev/bid/babeb69eb5744c14bb4d7c19f41c5bd7"
     },
     {
@@ -157,7 +133,7 @@
       "state": "CO",
       "response_deadline": "Jan 8, 2027",
       "deadline_iso": "2027-01-08",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "url": "https://noticedeck.pages.dev/bid/20142b715a844b9a94cc25d1393b555f"
     },
     {
@@ -169,7 +145,7 @@
       "state": "MS",
       "response_deadline": "Jan 8, 2027",
       "deadline_iso": "2027-01-08",
-      "days_remaining": 11,
+      "days_remaining": 10,
       "url": "https://noticedeck.pages.dev/bid/6d0bd80f516f495fa16fce351f5ae572"
     },
     {
@@ -181,8 +157,44 @@
       "state": "NY",
       "response_deadline": "Jan 11, 2027",
       "deadline_iso": "2027-01-11",
-      "days_remaining": 14,
+      "days_remaining": 13,
       "url": "https://noticedeck.pages.dev/bid/2246751664a443f98aae219fe93f72ea"
+    },
+    {
+      "notice_id": "345ec811c41e4efea3e62d4fd51ad744",
+      "title": "Laser Amplifier DPIS LDRD *No Substitutes*",
+      "agency": "Department of Energy",
+      "naics_code": "334516",
+      "set_aside": "Full & Open (No Set-Aside)",
+      "state": "NY",
+      "response_deadline": "Jan 11, 2027",
+      "deadline_iso": "2027-01-11",
+      "days_remaining": 13,
+      "url": "https://noticedeck.pages.dev/bid/345ec811c41e4efea3e62d4fd51ad744"
+    },
+    {
+      "notice_id": "87faf39920754310bd503f7281557c0a",
+      "title": "NX EQ Transesophageal Echocardiography (TEE)",
+      "agency": "Department of Veterans Affairs",
+      "naics_code": "334510",
+      "set_aside": "Service-Disabled Veteran-Owned (SDVOSB)",
+      "state": "MD",
+      "response_deadline": "Jan 12, 2027",
+      "deadline_iso": "2027-01-12",
+      "days_remaining": 14,
+      "url": "https://noticedeck.pages.dev/bid/87faf39920754310bd503f7281557c0a"
+    },
+    {
+      "notice_id": "3509e35c4f094a02b223381d99ca5029",
+      "title": "Solicitation: Repair Kit, Tentage",
+      "agency": "Department of Defense",
+      "naics_code": "314910",
+      "set_aside": "Total Small Business",
+      "state": "MI",
+      "response_deadline": "Jan 13, 2027",
+      "deadline_iso": "2027-01-13",
+      "days_remaining": 15,
+      "url": "https://noticedeck.pages.dev/bid/3509e35c4f094a02b223381d99ca5029"
     },
     {
       "notice_id": "721c029f91ac4cd69a119b2f613db536",
@@ -193,7 +205,7 @@
       "state": "VA",
       "response_deadline": "Jan 13, 2027",
       "deadline_iso": "2027-01-13",
-      "days_remaining": 16,
+      "days_remaining": 15,
       "url": "https://noticedeck.pages.dev/bid/721c029f91ac4cd69a119b2f613db536"
     },
     {
@@ -205,7 +217,7 @@
       "state": "MS",
       "response_deadline": "Jan 14, 2027",
       "deadline_iso": "2027-01-14",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "url": "https://noticedeck.pages.dev/bid/7f32a5516b354e2d84893caf392037f7"
     },
     {
@@ -217,7 +229,7 @@
       "state": "International",
       "response_deadline": "Jan 14, 2027",
       "deadline_iso": "2027-01-14",
-      "days_remaining": 17,
+      "days_remaining": 16,
       "url": "https://noticedeck.pages.dev/bid/913932d0b3eb4b43a77606385fa134b0"
     },
     {
@@ -229,7 +241,7 @@
       "state": "VA",
       "response_deadline": "Jan 15, 2027",
       "deadline_iso": "2027-01-15",
-      "days_remaining": 18,
+      "days_remaining": 17,
       "url": "https://noticedeck.pages.dev/bid/492c34a79cf7461086ab40714462a74e"
     },
     {
@@ -241,7 +253,7 @@
       "state": "PA",
       "response_deadline": "Jan 15, 2027",
       "deadline_iso": "2027-01-15",
-      "days_remaining": 18,
+      "days_remaining": 17,
       "url": "https://noticedeck.pages.dev/bid/920800eadc9649b09e077e1e3fa1285a"
     },
     {
@@ -253,7 +265,7 @@
       "state": "VA",
       "response_deadline": "Jan 15, 2027",
       "deadline_iso": "2027-01-15",
-      "days_remaining": 18,
+      "days_remaining": 17,
       "url": "https://noticedeck.pages.dev/bid/f5399bdc631245779ca84614535b238b"
     },
     {
@@ -265,7 +277,7 @@
       "state": "SC",
       "response_deadline": "Jan 21, 2027",
       "deadline_iso": "2027-01-21",
-      "days_remaining": 24,
+      "days_remaining": 23,
       "url": "https://noticedeck.pages.dev/bid/c241e9a8af4d4813bc1ac15b4bc81617"
     },
     {
@@ -277,7 +289,7 @@
       "state": "VA",
       "response_deadline": "Jan 25, 2027",
       "deadline_iso": "2027-01-25",
-      "days_remaining": 28,
+      "days_remaining": 27,
       "url": "https://noticedeck.pages.dev/bid/d9c9e7ef45874975b7dedc0d607548bf"
     },
     {
@@ -289,20 +301,8 @@
       "state": "International",
       "response_deadline": "Jan 28, 2027",
       "deadline_iso": "2027-01-28",
-      "days_remaining": 31,
+      "days_remaining": 30,
       "url": "https://noticedeck.pages.dev/bid/700670e664894e70adc042f01cafd97b"
-    },
-    {
-      "notice_id": "58e450bd42f04987bb2074d38ba00906",
-      "title": "GRCA 318719 North Rim & Springs",
-      "agency": "Interior, Department of The",
-      "naics_code": "237110",
-      "set_aside": "Full & Open (No Set-Aside)",
-      "state": "CO",
-      "response_deadline": "Jan 29, 2027",
-      "deadline_iso": "2027-01-29",
-      "days_remaining": 32,
-      "url": "https://noticedeck.pages.dev/bid/58e450bd42f04987bb2074d38ba00906"
     }
   ]
 }
