@@ -1,10 +1,8 @@
 # Federal IT, Software & Cloud Contracts (NAICS 541519 / 5415xx)
 
-Refreshed: 2026-12-29 (UTC) | Matching IT contracts: 1
+Refreshed: 2026-12-30 (UTC) | Matching IT contracts: 0
 
-| Closing Date | Days Left | NAICS | Set-Aside | State | Agency | Contract Opportunity |
-| :--- | ---: | :--- | :--- | :--- | :--- | :--- |
-| Jan 13, 2027 | 15d | `541519` | Full & Open (No Set-Aside) | VA | Interior, Department of The | [RFI for the Modernization and Replacement](https://noticedeck.pages.dev/bid/721c029f91ac4cd69a119b2f613db536) |
+No active IT or software services (NAICS 5415xx / 518210) closing-soon contracts matched today's snapshot. Check [`data/closing-soon-bids.md`](closing-soon-bids.md) for all active federal solicitations.
 
 ---
 
