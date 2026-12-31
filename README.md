@@ -2,7 +2,7 @@
 
 Daily curated open dataset tracking active, closing-soon US federal procurement opportunities compiled from public SAM.gov solicitations.
 
-- **Last Refreshed (UTC):** 2026-12-30
+- **Last Refreshed (UTC):** 2026-12-31
 - **Active Tracked Contracts:** 25
 - **IT & Software Services (NAICS 5415xx):** 0
 - **Free Daily Filtered Alerts:** [NoticeDeck](https://noticedeck.pages.dev)
@@ -20,21 +20,21 @@ Daily curated open dataset tracking active, closing-soon US federal procurement 
 
 | Closing Date | Days Left | NAICS | Set-Aside | State | Agency | Contract Opportunity |
 | :--- | ---: | :--- | :--- | :--- | :--- | :--- |
-| Jan 4, 2027 | 5d | `562991` | Total Small Business | International | Department of Defense | [Amendment 1 - Portable Toilet and Handwashing](https://noticedeck.pages.dev/bid/3463ba7d6cbb4e558b3d273b74ddbe17) |
-| Jan 4, 2027 | 5d | `541380` | Service-Disabled Veteran-Owned... | PA | Department of Veterans Affairs | [Solicitation Amendment / Biosafety Cabinet](https://noticedeck.pages.dev/bid/6a371b1ac27940b48364c950c86442bc) |
-| Jan 5, 2027 | 6d | `517111` | Total Small Business | GU | Department of Defense | [Naval Base Guam (NBG) Navy Marine Corp Relief](https://noticedeck.pages.dev/bid/40ae257ff4694ac388ca0182fb0981d5) |
-| Jan 6, 2027 | 7d | `484230` | Total Small Business | NE | Department of Agriculture | [Bessey Nursery Seedling Transportation - RFQ](https://noticedeck.pages.dev/bid/34b34917de804020a53d917accd3fee5) |
-| Jan 6, 2027 | 7d | `561621` | Total Small Business | FL | Department of Defense | [RFQ for Advanced Programs-OMN Security System](https://noticedeck.pages.dev/bid/469c666fa23a460a93ca52468cad0618) |
-| Jan 7, 2027 | 8d | `541620` | Total Small Business | CO | Department of Defense | [BSFB Asbestos Survey Services (FA254327Q0003)](https://noticedeck.pages.dev/bid/091d703663e6458ea63698ac64a3e64e) |
-| Jan 7, 2027 | 8d | `488310` | Full & Open (No Set-Aside) | CO | Interior, Department of The | [Ramp & Barge Services for The Statue of](https://noticedeck.pages.dev/bid/490de2f32ae04537a0851c38620dae22) |
-| Jan 8, 2027 | 9d | `236220` | Service-Disabled Veteran-Owned... | DC | General Services Administration | [Multiple Blanket Purchase Agreements for](https://noticedeck.pages.dev/bid/1e8562e40b8147e4bb46e78920fbf07f) |
-| Jan 8, 2027 | 9d | `517810` | Total Small Business | CO | Department of Defense | [Communications, Network, Engineering](https://noticedeck.pages.dev/bid/a8851f37c5144d388eded5b8541457e5) |
-| Jan 8, 2027 | 9d | `236220` | Full & Open (No Set-Aside) | MS | General Services Administration | [PreSolicitation Step 1 Court Security Project](https://noticedeck.pages.dev/bid/f05999c772cf4efd8a2b5a1373eac009) |
-| Jan 11, 2027 | 12d | `541990` | Service-Disabled Veteran-Owned... | NC | Department of Defense | [Small UAS (sUAS) Adversary Force (ADFOR)](https://noticedeck.pages.dev/bid/24d66cfebb20486190e738ba10f2cac7) |
-| Jan 12, 2027 | 13d | `513210` | Total Small Business | NJ | Department of Defense | [Cots Software License and Maintenance](https://noticedeck.pages.dev/bid/37369fce20074143a0ae91f9068d5535) |
-| Jan 12, 2027 | 13d | `541715` | Total Small Business | DC | Department of Defense | [Mission System R and D Support for Blossom](https://noticedeck.pages.dev/bid/73fd651fc96d4610b5472d5e0d899c86) |
-| Jan 12, 2027 | 13d | `237310` | Total Small Business | WI | Department of Defense | [New Contract - Replace Double Culvert on Pow](https://noticedeck.pages.dev/bid/7e700f3cf7904da88c03e23960468c87) |
-| Jan 13, 2027 | 14d | `513210` | Total Small Business | PA | Department of Defense | [CIO Adobe Software Renewal FY27 (W91QF027QA007)](https://noticedeck.pages.dev/bid/90caa9b9210b490b8de92dfca33a485f) |
+| Jan 4, 2027 | 4d | `236220` | Total Small Business | DC | Department of Agriculture | [Bonzi Quarantine Greenhouse for the U.S](https://noticedeck.pages.dev/bid/14e5fc93daff470eab919c26315adc17) |
+| Jan 4, 2027 | 4d | `541990` | Total Small Business | MS | National Aeronautics and Space Administ... | [Flight Multi Layer Insulation Blanket (Thermal](https://noticedeck.pages.dev/bid/164290b675a64b019416d8639a5eeb63) |
+| Jan 4, 2027 | 4d | `541990` | Total Small Business | NE | Department of Defense | [Eielson AFB Tank Inspections](https://noticedeck.pages.dev/bid/3a31975c142b4d249c2a0b19a5898397) |
+| Jan 4, 2027 | 4d | `562991` | Total Small Business | International | Department of Defense | [Amendment 2 - Portable Toilet and Handwashing](https://noticedeck.pages.dev/bid/49e8bedcf64845fab837b1d0d136a17d) |
+| Jan 5, 2027 | 5d | `236220` | Total Small Business | VA | Interior, Department of The | [Or-Malheur Nwr-Concrete Slab South Place](https://noticedeck.pages.dev/bid/02abfa67bc7a4d2e837dd3c52f9bee65) |
+| Jan 5, 2027 | 5d | `517111` | Total Small Business | CA | Department of Defense | [Commercial Internet Transport Service - Speeds](https://noticedeck.pages.dev/bid/0fb75691c3c84301b134fe36488031aa) |
+| Jan 5, 2027 | 5d | `517111` | Total Small Business | GU | Department of Defense | [Naval Base Guam (NBG) Navy Marine Corp Relief](https://noticedeck.pages.dev/bid/1b1806b6e5404a61b7551d4020e61a06) |
+| Jan 5, 2027 | 5d | `237990` | Total Small Business | MS | Department of Commerce | [Design-Build Repair and Renovation of the](https://noticedeck.pages.dev/bid/41f09161e7e642c5bc9de57e38749cfd) |
+| Jan 5, 2027 | 5d | `238210` | Total Small Business | PA | Department of Defense | [Electric Power Resiliency Building 56](https://noticedeck.pages.dev/bid/51c12afc67bc4052b68ecfe243b7af69) |
+| Jan 6, 2027 | 6d | `236220` | Service-Disabled Veteran-Owned... | TN | Department of Veterans Affairs | [614-27-1-5643-0001 - Project 614-27-101](https://noticedeck.pages.dev/bid/1d8cb28ae498416494e76ef59e3ed675) |
+| Jan 7, 2027 | 7d | `488310` | Full & Open (No Set-Aside) | CO | Interior, Department of The | [Ramp & Barge Services for The Statue of](https://noticedeck.pages.dev/bid/490de2f32ae04537a0851c38620dae22) |
+| Jan 7, 2027 | 7d | `236220` | Full & Open (No Set-Aside) | IL | Department of Defense | [Industry Day - Fort Sheridan Area Maintenance](https://noticedeck.pages.dev/bid/8b370fb85dc54a41b890cebccdd72400) |
+| Jan 8, 2027 | 8d | `221320` | Total Small Business | TN | Department of Agriculture | [USDA Forest Service Jacobs Creek JCC](https://noticedeck.pages.dev/bid/16958aab9d2a4b7f88344071b58c92f1) |
+| Jan 8, 2027 | 8d | `236220` | Service-Disabled Veteran-Owned... | DC | General Services Administration | [Multiple Blanket Purchase Agreements for](https://noticedeck.pages.dev/bid/1e8562e40b8147e4bb46e78920fbf07f) |
+| Jan 8, 2027 | 8d | `517810` | Total Small Business | CO | Department of Defense | [Communications, Network, Engineering](https://noticedeck.pages.dev/bid/a8851f37c5144d388eded5b8541457e5) |
 
 ---
 
