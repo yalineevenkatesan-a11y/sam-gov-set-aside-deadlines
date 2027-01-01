@@ -1,8 +1,10 @@
 # Federal IT, Software & Cloud Contracts (NAICS 541519 / 5415xx)
 
-Refreshed: 2026-12-31 (UTC) | Matching IT contracts: 0
+Refreshed: 2027-01-01 (UTC) | Matching IT contracts: 1
 
-No active IT or software services (NAICS 5415xx / 518210) closing-soon contracts matched today's snapshot. Check [`data/closing-soon-bids.md`](closing-soon-bids.md) for all active federal solicitations.
+| Closing Date | Days Left | NAICS | Set-Aside | State | Agency | Contract Opportunity |
+| :--- | ---: | :--- | :--- | :--- | :--- | :--- |
+| Jan 8, 2027 | 7d | `541519` | Total Small Business | DC | Federal Mediation and Conciliation Service | [FMCS Microsoft Unified Support Services](https://noticedeck.pages.dev/bid/02e2f25cb2a741eabc15e95c71413400) |
 
 ---
 
