@@ -1,34 +1,34 @@
 # Closing-Soon Federal Contracts (Full Snapshot)
 
-Refreshed: 2027-01-01 (UTC) | Total contracts: 25
+Refreshed: 2027-01-02 (UTC) | Total contracts: 25
 
 | Closing Date | Days Left | NAICS | Set-Aside | State | Agency | Contract Opportunity |
 | :--- | ---: | :--- | :--- | :--- | :--- | :--- |
-| Jan 4, 2027 | 3d | `562991` | Total Small Business | International | Department of Defense | [Amendment 2 - Portable Toilet and Handwashing](https://noticedeck.pages.dev/bid/49e8bedcf64845fab837b1d0d136a17d) |
-| Jan 4, 2027 | 3d | `811210` | Full & Open (No Set-Aside) | FL | Department of Defense | [Sole Source to RP America Inc., to Acquire](https://noticedeck.pages.dev/bid/5f9d3d45e9ea42c1a918209d7667a157) |
-| Jan 5, 2027 | 4d | `517111` | Total Small Business | CA | Department of Defense | [Commercial Internet Transport Service - Speeds](https://noticedeck.pages.dev/bid/0fb75691c3c84301b134fe36488031aa) |
-| Jan 5, 2027 | 4d | `517111` | Total Small Business | GU | Department of Defense | [Naval Base Guam (NBG) Navy Marine Corp Relief](https://noticedeck.pages.dev/bid/1b1806b6e5404a61b7551d4020e61a06) |
-| Jan 5, 2027 | 4d | `562211` | Full & Open (No Set-Aside) | GU | Department of Defense | [SOURCES SOUGHT - 36 LRS/ LGRF Packaging](https://noticedeck.pages.dev/bid/851d09f8c7f84cf99d7699c838222dd3) |
-| Jan 6, 2027 | 5d | `517112` | Total Small Business | GU | Department of Defense | [NCTS Guam Wireless Services and Devices](https://noticedeck.pages.dev/bid/4122876c61c84674b5fe38766ce34fb2) |
-| Jan 6, 2027 | 5d | `811310` | Total Small Business | CO | Interior, Department of The | [Inspection, Maintenance and Repair of](https://noticedeck.pages.dev/bid/bce079328fba46fca4d34d3166ac0b68) |
-| Jan 7, 2027 | 6d | `541330` | Service-Disabled Veteran-Owned... | VA | Department of Defense | [Master-at-Arms Career Training Continuum (MA](https://noticedeck.pages.dev/bid/01177545e1f342b1b1a39cf024ebbddf) |
-| Jan 8, 2027 | 7d | `541519` | Total Small Business | DC | Federal Mediation and Conciliation Service | [FMCS Microsoft Unified Support Services](https://noticedeck.pages.dev/bid/02e2f25cb2a741eabc15e95c71413400) |
-| Jan 8, 2027 | 7d | `221320` | Total Small Business | TN | Department of Agriculture | [USDA Forest Service Jacobs Creek JCC](https://noticedeck.pages.dev/bid/16958aab9d2a4b7f88344071b58c92f1) |
-| Jan 8, 2027 | 7d | `236220` | Full & Open (No Set-Aside) | FL | Department of Defense | [RFP - P1050 Maintenance Hangar at Nas Jrb Fort](https://noticedeck.pages.dev/bid/285aed4c84d94c0192a1fe4fef4a781f) |
-| Jan 8, 2027 | 7d | `561730` | Total Small Business | OR | Department of Agriculture | [Landscape maintenance contract for USDA-ARS in](https://noticedeck.pages.dev/bid/481d8f4934b94440b986ce4cfaadfe41) |
-| Jan 8, 2027 | 7d | `541350` | Total Small Business | KS | Department of Veterans Affairs | [Annual / Sem-i annual fire smoke](https://noticedeck.pages.dev/bid/556cc93ea4124729ae4f0de9ac71c6af) |
-| Jan 8, 2027 | 7d | `532490` | Total Small Business | GA | Department of Defense | [Winn Army Community Hospital (WACH)](https://noticedeck.pages.dev/bid/d3dc9b95aabc424cba279031bc5fe3a3) |
-| Jan 12, 2027 | 11d | `562910` | Total Small Business | CA | Department of Homeland Security | [Sanitizing Services for Maintenance](https://noticedeck.pages.dev/bid/6c1a1755b76f4a2aaf329fbdee5097a2) |
-| Jan 13, 2027 | 12d | `562111` | Total Small Business | LA | Department of Defense | [FY27 APOD Solid Waste (Fort Polk)](https://noticedeck.pages.dev/bid/3ad7e973364a4cb1b2e892909c129599) |
-| Jan 13, 2027 | 12d | `332913` | Full & Open (No Set-Aside) | VA | Department of Defense | [USNS Newport Vacuum Sewage Material](https://noticedeck.pages.dev/bid/45c9fedbf17344fb8ce5bfa4a42a5820) |
-| Jan 14, 2027 | 13d | `562998` | Full & Open (No Set-Aside) | Japan | Department of Defense | [Kadena America Fest 2027 Support - Sources](https://noticedeck.pages.dev/bid/164111f60a8647e9807c11c11aa1f16c) |
-| Jan 14, 2027 | 13d | `541614` | Service-Disabled Veteran-Owned... | NY | Department of Defense | [PAAT Fort Drum (W911S227QA019)](https://noticedeck.pages.dev/bid/1dc09d64ca254b749178cea6c5f3b1e6) |
-| Jan 14, 2027 | 13d | `237310` | Total Small Business | KY | Department of Defense | [Littcarr Campground Paving at Carr Creek Lake](https://noticedeck.pages.dev/bid/2fe03b8523594bf3ab9dc383b7bfd6c0) |
-| Jan 14, 2027 | 13d | `334516` | Full & Open (No Set-Aside) | AL | Department of Homeland Security | [Notice of Intent to Award to the Only](https://noticedeck.pages.dev/bid/905ca4dd253b4f7c9d7316470a8716d4) |
-| Jan 15, 2027 | 14d | `485991` | Service-Disabled Veteran-Owned... | MS | Department of Veterans Affairs | [Non- Emergent Patient Transportation](https://noticedeck.pages.dev/bid/34bd59963f244b078edea1f5db3ac424) |
-| Jan 15, 2027 | 14d | `541614` | Partial Small Business | PA | Department of Defense | [Naval Supply Systems Command (NAVSUP)](https://noticedeck.pages.dev/bid/382f93690b2a444fbe146a17f2f320cf) |
-| Jan 15, 2027 | 14d | `238990` | Service-Disabled Veteran-Owned... | MA | Department of Veterans Affairs | [Emergency Door Repair Service with 4 (1-year](https://noticedeck.pages.dev/bid/390c1d04a288498da07e59b27b2ed7bf) |
-| Jan 15, 2027 | 14d | `811412` | Total Small Business | ND | Department of Defense | [MAF kitchen Equipment Diagnosis and Repair BPA](https://noticedeck.pages.dev/bid/ba17d2d090404b389ef3f520e9132173) |
+| Jan 4, 2027 | 2d | `811210` | Full & Open (No Set-Aside) | FL | Department of Defense | [Sole Source to RP America Inc., to Acquire](https://noticedeck.pages.dev/bid/5f9d3d45e9ea42c1a918209d7667a157) |
+| Jan 5, 2027 | 3d | `561210` | Service-Disabled Veteran-Owned... | MI | Department of Veterans Affairs | [H291 - Battle Creek VAMC Annual Diesel Fuel](https://noticedeck.pages.dev/bid/7d9e997d7b2a45afa48c346d12b73cbd) |
+| Jan 5, 2027 | 3d | `562211` | Full & Open (No Set-Aside) | GU | Department of Defense | [SOURCES SOUGHT - 36 LRS/ LGRF Packaging](https://noticedeck.pages.dev/bid/851d09f8c7f84cf99d7699c838222dd3) |
+| Jan 5, 2027 | 3d | `611699` | Total Small Business | HI | Department of Defense | [HIARNG SVC CERFP Exercise Support FY 27](https://noticedeck.pages.dev/bid/e6119e55f2c746b5bd699463870828ff) |
+| Jan 6, 2027 | 4d | `561740` | Total Small Business | FL | Department of Defense | [Carpet and Tile Cleaning for 337 EWS NIRL](https://noticedeck.pages.dev/bid/3a3815b3829a4b7cb0b024b144869eea) |
+| Jan 6, 2027 | 4d | `517112` | Total Small Business | GU | Department of Defense | [NCTS Guam Wireless Services and Devices](https://noticedeck.pages.dev/bid/4122876c61c84674b5fe38766ce34fb2) |
+| Jan 6, 2027 | 4d | `541519` | Total Small Business | KY | Department of Defense | [Call Center Services - Extended Hours](https://noticedeck.pages.dev/bid/68d1f48589dd484d97358c8e8c5aa551) |
+| Jan 6, 2027 | 4d | `484210` | Women-Owned Small Business (WOSB) | VA | Department of Defense | [MSC X-132 Headquarters / Atlantic Area Command](https://noticedeck.pages.dev/bid/916f0153a0e54c16b73c0f5421dd161a) |
+| Jan 6, 2027 | 4d | `811310` | Total Small Business | CO | Interior, Department of The | [Inspection, Maintenance and Repair of](https://noticedeck.pages.dev/bid/bce079328fba46fca4d34d3166ac0b68) |
+| Jan 7, 2027 | 5d | `541350` | Total Small Business | NY | Department of Defense | [Tank Testing Fort Drum, NY (W911S227QA021)](https://noticedeck.pages.dev/bid/4591867b92114dae8d05b8c665e3e3aa) |
+| Jan 7, 2027 | 5d | `541512` | Full & Open (No Set-Aside) | CA | Department of Defense | [Regenerative Grazing Open Air Lab (R-GOAL)](https://noticedeck.pages.dev/bid/78396513de1f43ce8d593e76ee9ed19f) |
+| Jan 8, 2027 | 6d | `541850` | Total Small Business | Brazil | Department of Defense | [RFQ Laad 2027 Exhibit Booth Build](https://noticedeck.pages.dev/bid/0d55cb0af4224018b1a871783a53216b) |
+| Jan 8, 2027 | 6d | `236220` | Full & Open (No Set-Aside) | FL | Department of Defense | [RFP - P1050 Maintenance Hangar at Nas Jrb Fort](https://noticedeck.pages.dev/bid/285aed4c84d94c0192a1fe4fef4a781f) |
+| Jan 8, 2027 | 6d | `541330` | Total Small Business | MD | Department of Commerce | [RFQ SF330 - NOAA Western Region Architect and](https://noticedeck.pages.dev/bid/4977cc68f7dc443ca49ae25fa7695411) |
+| Jan 8, 2027 | 6d | `561492` | Total Small Business | IN | Department of Defense | [Court Reporting Services (HQ042327QE016)](https://noticedeck.pages.dev/bid/5be43a64cd0e4b9ead8cfd51798d56ca) |
+| Jan 8, 2027 | 6d | `541330` | Total Small Business | MD | Department of Commerce | [RFQ SF330 - NOAA Eastern Region Architect and](https://noticedeck.pages.dev/bid/6ba0c17807e04be49e7aab62b671877e) |
+| Jan 8, 2027 | 6d | `517810` | Total Small Business | CO | Department of Defense | [Communications, Network, Engineering](https://noticedeck.pages.dev/bid/8513d598a8e04a84b395dd2a65661956) |
+| Jan 11, 2027 | 9d | `541512` | Total Small Business | NC | Department of Homeland Security | [Closed Caption Television (CCTV) Maintenance](https://noticedeck.pages.dev/bid/68ad212f5d3d4890971be4c7884a5c92) |
+| Jan 12, 2027 | 10d | `561210` | Total Small Business | CA | Department of Defense | [Base Operations Support Contract (BOSC) for](https://noticedeck.pages.dev/bid/3af3f6609f334b0ca9523e68f4f1cbc4) |
+| Jan 12, 2027 | 10d | `561790` | Total Small Business | MT | Department of Agriculture | [Kootenai NF Supervisors Office Snow Removal](https://noticedeck.pages.dev/bid/54607ab49ee64c6cba568fa79a06a57a) |
+| Jan 14, 2027 | 12d | `334516` | Full & Open (No Set-Aside) | AL | Department of Homeland Security | [Notice of Intent to Award to the Only](https://noticedeck.pages.dev/bid/905ca4dd253b4f7c9d7316470a8716d4) |
+| Jan 15, 2027 | 13d | `237990` | Total Small Business | CA | Department of Defense | [USACE SPK DBB Construction - Sacramento River](https://noticedeck.pages.dev/bid/01e96afcce8541a79d4a776b13baa951) |
+| Jan 15, 2027 | 13d | `236220` | Service-Disabled Veteran-Owned... | PR | Department of Veterans Affairs | [Demolish Breezeway Entrance Concrete Roof](https://noticedeck.pages.dev/bid/26aa1949ca574b6780fea1228d209093) |
+| Jan 15, 2027 | 13d | `236220` | Service-Disabled Veteran-Owned... | CA | Department of Veterans Affairs | [Install and Upgrade 2nd Floor Duct Work](https://noticedeck.pages.dev/bid/33af15ee8d834566b8e7f65b86571ad0) |
+| Jan 15, 2027 | 13d | `238290` | Total Small Business | ID | Department of Agriculture | [Boise National Forest Lowman Office](https://noticedeck.pages.dev/bid/636d16b72a764420a2833ab8e52614e3) |
 
 ---
 
